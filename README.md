@@ -10,7 +10,7 @@ I am Maria, an experienced product owner and a student of the web developers pro
 Helps users to follow exercises and training programs that they have been given by their physiotherapist and other caregivers. The application lets them add training programs and exercises and provides statistics on exercises performed.   
 This is a fullstack application with a Node.js/Express backend and a frontend that uses web components. 
 
-#### Shoreline Buildings: [Application](https://shorelinebuildings.mariamair.se/) | [Repo](https://github.com/mariamair/shoreline-buildings-minimized) 
+#### Shoreline Buildings: [Application](https://mariamair.se/shorelinebuildings) | [Repo](https://github.com/mariamair/shoreline-buildings-minimized) 
 An interactive visualization of data about shoreline buildings in Sweden's regions and municipalities.
 Java SpringBoot backend・GraphQL API・React/Next.js frontend・OAuth/OICD using Google・Python seed script・PostgreSQL database・CI/CD pipeline・Postman/Newman API tests.
 
