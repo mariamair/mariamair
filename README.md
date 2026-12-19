@@ -17,10 +17,14 @@ This is a fullstack application with a Node.js/Express backend and a frontend th
 #### group-into-intervals: [NPM Package](https://www.npmjs.com/package/group-into-intervals) | [Repo](https://github.com/mariamair/group-into-intervals) 
 A javascript module that helps with data visualisation by grouping data points into intervals. The intervals can be combined with different color schemes.
 
+#### MSP-Symphony: [Branch](https://github.com/mariamair/MEV2025-MSP-Symphony/tree/mev2025-import-different-area-types)
+Participated in the Mistra Co-Creating Better Blue (C2B2) Hackathon where I started to implement user import of calculation areas.
+
 ---
 
 ### Tools, frameworks, libraries and operating systems
 ![Apollo GraphQL](https://img.shields.io/badge/Apollo%20GraphQL-311C87?logo=apollographql&logoColor=fff)
+![Azure DevOps](https://custom-icon-badges.demolab.com/badge/Azure%20DevOps-0078D7?logo=azure-devops-white&logoColor=fff)
 ![Cypress](https://img.shields.io/badge/Cypress-69D3A7?logo=cypress&logoColor=fff)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)
 ![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?logo=express&logoColor=%2361DAFB)
