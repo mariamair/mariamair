@@ -18,7 +18,7 @@ This is a fullstack application with a Node.js/Express backend and a frontend th
 A javascript module that helps with data visualisation by grouping data points into intervals. The intervals can be combined with different color schemes.
 
 #### MSP-Symphony: [Branch](https://github.com/mariamair/MEV2025-MSP-Symphony/tree/mev2025-import-different-area-types)
-Participated in the Mistra Co-Creating Better Blue (C2B2) Hackathon where I started to implement user import of calculation areas.
+Participated in the Mistra Co-Creating Better Blue (C2B2) Hackathon where I started to implement import of calculation areas through user interface.
 
 ---
 
